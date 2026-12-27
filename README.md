@@ -19,8 +19,9 @@
 • 🔴 [YouTube](https://youtube.com/@oldhorizons?si=1AuktTuvC0YaW7xQ "YouTube")\
 • 🔵 [Telegram](https://t.me/oldhorizons "Telegram")\
 • 💽 [Discord](https://discord.gg/p4KnZEVPgT "Discord")\
+• 🌐 [Сайт](https://one-studio-spgd.github.io/Site/ "Сайт")\
+• 🔥 [Fandom](https://old-horizons.fandom.com/ru/wiki/Old_Horizons "Fandom")\
 • 🎁 [Почта](mailto:oldhorizonsofficial@gmail.com "Gmail")
-• 🌐 [Сайт](https://one-studio-spgd.github.io/Site/ "Сайт")
 
 <img width="1280" height="1115" alt="1" src="https://github.com/user-attachments/assets/180654c2-6f06-4b8b-99d4-52d4f7cb28dc" />
 
