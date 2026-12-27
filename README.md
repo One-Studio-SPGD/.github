@@ -29,7 +29,7 @@
 • 🗑️ [Трешбокс](https://trashbox.ru/topics/192503/old-horizons "Tрешбокс")\
 • ⚫ [GitHub](https://github.com/One-Studio-SP/Old-Horizons "GitHub")\
 • 🏪 [itch.io](https://gap-apk.itch.io/old-horizons "itch.io")\
-• 🩴 [Zoro Game Store](https://zoro-game.store/pages/game/game.html?id=52 "Zoro Game Store")\
+• 🩴 [Zoro Game Store](https://zoro-game.store/game?id=game_6b2be66aabdea "Zoro Game Store")\
 • ⚡ [Game Jolt](https://gamejolt.com/games/oldhorizons/992533 "Game Jolt")\
 • 🔵 [RuStore](https://www.rustore.ru/catalog/app/com.oldhorizons.app "RuStore")
 
