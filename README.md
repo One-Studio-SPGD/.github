@@ -20,6 +20,7 @@
 • 🔵 [Telegram](https://t.me/oldhorizons "Telegram")\
 • 💽 [Discord](https://discord.gg/p4KnZEVPgT "Discord")\
 • 🎁 [Почта](mailto:oldhorizonsofficial@gmail.com "Gmail")
+• 🌐 [Сайт](https://one-studio-spgd.github.io/Site/ "Сайт")
 
 <img width="1280" height="1115" alt="1" src="https://github.com/user-attachments/assets/180654c2-6f06-4b8b-99d4-52d4f7cb28dc" />
 
